@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scipy
+yfinance
+statsmodels
+pandas-datareader   # optional: Project 7 downloads the factor files directly if this is missing or fails
+ipykernel           # lets Cursor and Jupyter run the notebooks
