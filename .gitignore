@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Dashboards the notebooks save next to themselves.
+# The same charts are already embedded in each notebook's output.
+project*_dashboard.png
